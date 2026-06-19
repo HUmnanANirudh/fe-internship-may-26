@@ -7,3 +7,11 @@ export interface Item {
   description: string
   stars: number
 }
+
+export interface UseSearchReturn {
+  query: string
+  setQuery: (q: string) => void
+  results: Item[]
+  isLoading: boolean
+  error: string | null
+}
